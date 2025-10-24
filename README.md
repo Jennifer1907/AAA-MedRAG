@@ -38,68 +38,11 @@ D --> E[💾 FAISS Vector Store]
 E --> F[🔍 Retriever]
 F --> G[🗣️ Groq LLM Composer]
 G --> H[📤 Structured Response with Citation]
+```
 
-**## 🚀 Getting Started**
-1️⃣ Clone the repository
-git clone https://github.com/ha-nguyen/AAA_AI_Assistant.git
-cd AAA_AI_Assistant
-2️⃣ Create environment
-python -m venv venv
-source venv/bin/activate  # (Linux/Mac)
-venv\Scripts\activate     # (Windows)
-3️⃣ Install dependencies
-pip install -r requirements.txt
-4️⃣ Run the Jupyter notebook
-jupyter notebook AAA_AI_Assistant.ipynb
+---
 
-## 🧩 Directory Structure
-AAA_AI_Assistant/
-│
-├── data/
-│   └── ESVS_2024_AAA_Guideline.pdf     # Reference document
-│
-├── notebooks/
-│   └── AAA_RAG_Workflow.ipynb          # Main notebook
-│
-├── modules/
-│   ├── loader.py                       # PDF loader & cleaner
-│   ├── embedder.py                     # Embedding functions
-│   ├── retriever.py                    # FAISS vector retrieval
-│   └── generator.py                    # Groq LLM-based response
-│
-├── requirements.txt
-└── README.md
-🩸 Example Query
-User:
-“What are the indications for elective repair of abdominal aortic aneurysm in men and women?”
-
-Assistant:
-According to ESVS 2024 Guideline Section 4.2:
-Elective repair is recommended for men with AAA ≥55 mm.
-For women, ≥50 mm or rapidly expanding aneurysm (>10 mm/year).
-Citation: ESVS 2024 AAA Guideline, Page 32.
-
-🧑‍💻 Tech Stack
-Component	Description
-LangChain	Framework for RAG pipeline construction
-FAISS	Local vector store for semantic retrieval
-Groq LLM	Fast inference for large language models
-PyPDFLoader / HuggingFace Embeddings	Document ingestion & encoding
-Jupyter Notebook	Interactive environment for research and debugging
-
-🧭 Roadmap
- Build end-to-end RAG pipeline
- Integrate ESVS 2024 AAA Guideline
- Add prompt evaluation metrics (faithfulness, context relevance)
- Extend to other vascular diseases (carotid, peripheral artery)
- Deploy via Gradio/Streamlit clinical interface
-
-🧾 Citation
-If you use this work, please cite:
-Ha Nguyen. (2025). AAA_AI_Assistant: Retrieval-Augmented AI Assistant for Abdominal Aortic Aneurysm Management.
-GitHub Repository: https://github.com/ha-nguyen/AAA_AI_Assistant
-
-🫀 Acknowledgments
+## 🧬 Thank you
 Special thanks to:
 European Society for Vascular Surgery (ESVS) for the open access 2024 AAA Guideline.
 LangChain and Groq teams for enabling modular and efficient RAG development.
